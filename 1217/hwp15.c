@@ -16,7 +16,7 @@ int main(void)
         printf("檔案拷貝完成!!\n");
     }
     else
-        printf("檔案開啟失敗!!\n");
+        printf("fail\n");
     system("pause");
     return 0;
 }
